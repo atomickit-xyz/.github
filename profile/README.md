@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/atomickit-xyz/.github/main/profile/banner-light.png" width="100%" alt="AtomicKit: check the network before you sign. Independent, devnet only, pre-1.0. Every fact is marked confirmed, draft, candidate or unknown.">
 </picture>
 
-**Unofficial** TypeScript SDK, CLI and post-quantum readiness scanner for BNB Chain **New L1**, with a Rust port.
+**Independent** TypeScript SDK, CLI and post-quantum readiness scanner for BNB Chain **New L1**, with a Rust port.
 Not affiliated with or endorsed by BNB Chain.
 
 > **Pre-1.0, devnet only.** Do not use keys that control real value. Parts of New L1 are unpublished: AtomicKit labels every assumption and refuses to sign until it has checked the network.
